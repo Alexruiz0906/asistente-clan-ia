@@ -11,8 +11,8 @@ Entrega del módulo de IA (Trayecto 2, Riwi): un asistente que responde dudas de
 | Semana 2 · Decisiones de uso responsable | [`semana-2-ia-responsable/decisiones-uso-responsable.md`](semana-2-ia-responsable/decisiones-uso-responsable.md) |
 | Semana 2 · Reglas en código + pruebas | [`semana-2-ia-responsable/reglas.js`](semana-2-ia-responsable/reglas.js) |
 | Resumen de funciones y decisiones | [`resumen-funciones-y-decisiones.md`](resumen-funciones-y-decisiones.md) |
-| Conexión con OpenRouter (Lovable) | _(pendiente: enlace al proyecto de Lovable)_ |
-| Chatbot publicado | _(pendiente: enlace público)_ |
+| Conexión con OpenRouter (Lovable) | Proyecto en Lovable con Lovable Cloud: la función `chat` llama a OpenRouter con `openai/gpt-4o-mini` (prompt usado en [`lovable/prompt-lovable.md`](lovable/prompt-lovable.md)) |
+| Chatbot publicado | https://asistente-del-clan.lovable.app |
 
 ## Cómo verlo
 

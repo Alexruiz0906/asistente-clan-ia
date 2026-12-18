@@ -36,4 +36,8 @@ Asistente del clan: responde dudas de los coders de Riwi sobre el calendario, la
 
 ## Modelo elegido
 
-_(llenar: el modelo de OpenRouter que quedó conectado en Lovable y por qué)_
+`openai/gpt-4o-mini` por OpenRouter, con temperatura 0.2. Lo elegí porque es barato y rápido para preguntas cortas, responde bien en español y, como solo usa un contexto pequeño (el calendario), no necesita un modelo más grande. El nombre del modelo aparece en la interfaz, debajo del título.
+
+La clave de OpenRouter está guardada como secreto en Lovable Cloud (solo la usa el servidor) y tiene un límite de gasto de 1 USD.
+
+Chatbot publicado: https://asistente-del-clan.lovable.app
