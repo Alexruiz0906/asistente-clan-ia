@@ -26,3 +26,14 @@ Reglas (antes de enviar al modelo, en la edge function):
 Prompt de sistema del modelo:
 "Eres el Asistente del clan de Riwi. Respondes en español, en máximo 4 líneas, solo con la información de este contexto: las sesiones de IA son los martes, una hora con el clan; antes de cada sesión se ve el video y se responde el quiz de la semana; la entrega de IA del Trayecto 2 es un .zip y un repositorio, hasta el viernes a las 11:59 p. m. Si la respuesta no está en el contexto, di 'No tengo esa información, pregúntale a tu coach' y no inventes. Al final de cada respuesta escribe 'Fuente: Calendario de la cohorte' cuando uses el contexto. Nunca digas que eres una persona."
 ```
+
+## Ajuste después de probar
+
+Al probarlo, el asistente respondía "No tengo esa información" hasta a un "hola". Le pedí a Lovable:
+
+- Saludos y agradecimientos: responder corto y decir en qué ayuda, sin fuente.
+- Preguntas generales de estudio o programación: responder breve, sin inventar datos de la cohorte.
+- Solo si piden un dato de la cohorte que no está en el contexto: "No tengo esa información, pregúntale a tu coach."
+- Fuente solo cuando la respuesta usa el calendario.
+
+Se agregaron pruebas para "hola" y "gracias" (19 pruebas pasan).
