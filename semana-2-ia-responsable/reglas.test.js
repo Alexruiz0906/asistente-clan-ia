@@ -1,4 +1,4 @@
-// Pruebas de las reglas. Correr con: node --test semana-2-ia-responsable/reglas.test.jsreglas.test.js
+// Pruebas de las reglas. Correr con: node --test semana-2-ia-responsable/reglas.test.js
 const test = require("node:test");
 const assert = require("node:assert");
 const { protegerDatos, requiereHumano, aviso, prepararPregunta } = require("./reglas.js");
