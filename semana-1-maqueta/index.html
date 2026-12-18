@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asistente del clan · maqueta</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="asistente">
+    <header>
+      <h1>Asistente del clan</h1>
+      <p class="subtitulo">Dudas sobre el calendario, las entregas y las sesiones de Riwi.</p>
+      <!-- El aviso va arriba, junto al título, para que se vea (no al pie) -->
+      <p class="aviso">⚠️ Respuestas generadas con IA: pueden contener errores. Verifica los datos importantes en la fuente.</p>
+    </header>
+
+    <!-- Menú para revisar los 4 estados de la maqueta (solo para la demo) -->
+    <nav class="estados" aria-label="Estados de la maqueta">
+      <span>Ver estado:</span>
+      <button type="button" data-estado="vacio" class="activo">1. Vacío</button>
+      <button type="button" data-estado="cargando">2. Cargando</button>
+      <button type="button" data-estado="respuesta">3. Respuesta</button>
+      <button type="button" data-estado="error">4. Error</button>
+    </nav>
+
+    <section class="chat" aria-live="polite">
+      <!-- Estado 1: vacío, con sugerencias para empezar -->
+      <div class="estado" id="estado-vacio">
+        <p class="bienvenida">👋 Hola, coder. Puedo ayudarte con preguntas como estas:</p>
+        <ul class="sugerencias">
+          <li><button type="button" class="sugerencia">¿Cuándo es la sesión de IA?</button></li>
+          <li><button type="button" class="sugerencia">¿Cuándo se entrega el proyecto del trayecto?</button></li>
+          <li><button type="button" class="sugerencia">¿Qué hago antes de la sesión con mi clan?</button></li>
+        </ul>
+      </div>
+
+      <!-- Estado 2: cargando -->
+      <div class="estado oculto" id="estado-cargando">
+        <div class="mensaje usuario">¿Cuándo es la sesión de IA?</div>
+        <div class="mensaje asistente cargando">Pensando<span class="puntos">…</span></div>
+      </div>
+
+      <!-- Estado 3: respuesta con fuente (y un "no sé" honesto) -->
+      <div class="estado oculto" id="estado-respuesta">
+        <div class="mensaje usuario">¿Cuándo es la sesión de IA?</div>
+        <div class="mensaje asistente">
+          Los martes, una hora con tu clan. Antes de la sesión revisa el video y el quiz de la semana.
+          <p class="fuente">Fuente: <a href="#">Calendario de la cohorte</a></p>
+        </div>
+        <div class="mensaje usuario">¿Cuál es mi nota del módulo?</div>
+        <div class="mensaje asistente error">
+          No tengo acceso a las notas y ese tema lo atiende una persona. Pregúntale a tu coach.
+          <p class="fuente">Regla aplicada: los temas de notas los responde el equipo de formación.</p>
+        </div>
+      </div>
+
+      <!-- Estado 4: error del servicio, con mensaje claro y salida -->
+      <div class="estado oculto" id="estado-error">
+        <div class="mensaje usuario">¿Cuándo se entrega el proyecto del trayecto?</div>
+        <div class="mensaje asistente error">
+          No pude responder en este momento. Intenta de nuevo en unos segundos o habla con tu coach.
+          <button type="button" class="reintentar">🔄 Reintentar</button>
+        </div>
+      </div>
+    </section>
+
+    <form id="formulario">
+      <label for="pregunta">Tu pregunta</label>
+      <input id="pregunta" name="pregunta" placeholder="Ej.: ¿cuándo es la sesión de IA?" autocomplete="off">
+      <button type="submit">Enviar</button>
+    </form>
+    <p class="nota-privacidad">No escribas tu cédula, celular ni datos de salud: el asistente no los necesita.</p>
+
+    <a class="humano" href="#">🙋 Hablar con un coach</a>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
